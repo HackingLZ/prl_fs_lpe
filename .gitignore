@@ -1,0 +1,17 @@
+# Build output / binaries
+poc/bin/
+*.exe
+*.dll
+*.obj
+*.pdb
+
+# Evidence / engagement artifacts
+evidence/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
